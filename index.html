@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chef em Casa</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta name="theme-color" content="#FF5A2C">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FF5A2C;color:#fff;font:18px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+img{width:120px;height:120px;border-radius:28px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+h1{font-size:30px;margin:18px 0 6px}
+a{display:inline-block;margin-top:18px;background:#fff;color:#c33a12;font-weight:700;text-decoration:none;padding:16px 28px;border-radius:14px;font-size:20px}
+p{max-width:340px;margin:10px auto 0}
+</style>
+</head>
+<body>
+<main>
+<img src="icone-512.png" alt="">
+<h1>Chef em Casa</h1>
+<a id="abrir" href="https://claude.ai/artifact/PxiPD9MiEnnpZgdntZgX3P">Abrir a ferramenta</a>
+<p id="dica">Para ter o ícone na tela do celular: toque nos três pontinhos do Chrome e escolha "Adicionar à tela inicial" ou "Instalar app".</p>
+</main>
+<script>
+var app=/[?&]app=1/.test(location.search)||matchMedia('(display-mode: standalone)').matches;
+if(app){document.getElementById('dica').textContent='Abrindo…';location.replace(document.getElementById('abrir').href)}
+</script>
+</body>
+</html>
